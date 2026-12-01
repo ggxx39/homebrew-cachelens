@@ -1,6 +1,6 @@
 cask "cachelens" do
-  version "0.3.0"
-  sha256 "ac4439ac20e087d22c758714f0201f8eb377ffaf9af4d7d9577ef09a0d28cc7a"
+  version "0.4.0"
+  sha256 "b05398437b997048b0ba01ee40943d54603d9e0b19b48efafac0023c031f4ec0"
 
   url "https://github.com/ggxx39/cachelens/releases/download/v#{version}/CacheLens.dmg"
   name "CacheLens"
